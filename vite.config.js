@@ -1,5 +1,6 @@
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-  base: './',
+  // GitHub Pages 项目站：https://jaxsyu.github.io/yu-space/
+  base: '/yu-space/',
 });

@@ -11,4 +11,4 @@ npm run preview  # 预览构建结果
 
 **更新项目列表**：编辑 `src/data/projects.js`，保存后重新 `build` 并部署。
 
-**部署**：将 `dist/` 上传到任意静态托管（GitHub Pages、Vercel、Cloudflare Pages 等）。`vite.config.js` 中 `base: './'` 适合相对路径；若使用 GitHub 项目页，改为 `base: '/仓库名/'` 后再构建。
+**部署**：推送到 `main` 后 GitHub Actions 自动发布到 Pages。线上地址：<https://jaxsyu.github.io/yu-space/>
