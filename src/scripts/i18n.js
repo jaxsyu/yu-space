@@ -1,3 +1,5 @@
+import { updateThemeButton } from './theme.js';
+
 let lang = 'en';
 let onChange = () => {};
 
@@ -15,13 +17,14 @@ function applyDocumentLang() {
 
 function updateNavToggleAria(root) {
   const toggle = root.querySelector('#yu-nav-toggle');
-  if (!toggle) return;
-  const open = toggle.getAttribute('aria-expanded') === 'true';
+  const navClose = root.querySelector('#yu-nav-close');
+  const open = toggle?.getAttribute('aria-expanded') === 'true';
   const labels =
     lang === 'en'
       ? { open: 'Open menu', close: 'Close menu' }
       : { open: '打开菜单', close: '关闭菜单' };
-  toggle.setAttribute('aria-label', open ? labels.close : labels.open);
+  if (toggle) toggle.setAttribute('aria-label', open ? labels.close : labels.open);
+  if (navClose) navClose.setAttribute('aria-label', labels.close);
 }
 
 export function applyTranslations(root = document) {
@@ -30,6 +33,7 @@ export function applyTranslations(root = document) {
   });
   applyDocumentLang();
   updateNavToggleAria(root);
+  updateThemeButton(root, lang);
 }
 
 export function refreshNavToggleAria(root = document) {
@@ -41,6 +45,8 @@ export function initI18n(root = document) {
   if (!langBtn) return;
 
   applyDocumentLang();
+  updateThemeButton(root, lang);
+
   langBtn.addEventListener('click', () => {
     lang = lang === 'en' ? 'zh' : 'en';
     applyTranslations(root);

@@ -1,12 +1,36 @@
 import { projects } from '../data/projects.js';
 import { getLang, initI18n, refreshNavToggleAria, setLangChangeHandler } from './i18n.js';
+import { initTheme } from './theme.js';
 
 const root = document;
 
 function initMobileNav() {
   const toggle = root.querySelector('#yu-nav-toggle');
   const menu = root.querySelector('#yu-nav-menu');
-  if (!toggle || !menu) return;
+  const navClose = root.querySelector('#yu-nav-close');
+  const navEnd = root.querySelector('.nav-end');
+  if (!toggle || !menu || !navEnd) return;
+
+  const mobileMq = window.matchMedia('(max-width: 760px)');
+
+  /** 窄屏下把菜单挂到 body，避免 header 层叠导致 fixed 错位 */
+  const placeMenu = () => {
+    if (mobileMq.matches) {
+      if (menu.parentElement !== document.body) {
+        document.body.appendChild(menu);
+      }
+      return;
+    }
+    if (menu.parentElement !== navEnd) {
+      navEnd.insertBefore(menu, navEnd.firstChild);
+    }
+    menu.classList.remove('nav-right--open');
+    toggle.setAttribute('aria-expanded', 'false');
+    document.body.classList.remove('nav-menu-open');
+  };
+
+  placeMenu();
+  mobileMq.addEventListener('change', placeMenu);
 
   const close = () => {
     menu.classList.remove('nav-right--open');
@@ -15,12 +39,19 @@ function initMobileNav() {
     refreshNavToggleAria(root);
   };
 
-  toggle.addEventListener('click', () => {
-    const open = menu.classList.toggle('nav-right--open');
+  const setOpen = (open) => {
+    menu.classList.toggle('nav-right--open', open);
     toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
     document.body.classList.toggle('nav-menu-open', open);
     refreshNavToggleAria(root);
+  };
+
+  toggle.addEventListener('click', () => {
+    placeMenu();
+    setOpen(!menu.classList.contains('nav-right--open'));
   });
+
+  navClose?.addEventListener('click', close);
 
   menu.querySelectorAll('a[href^="#"]').forEach((link) => {
     link.addEventListener('click', close);
@@ -145,6 +176,7 @@ function initCarousel() {
   render();
 }
 
+initTheme(root);
 initI18n(root);
 initMobileNav();
 initCarousel();
