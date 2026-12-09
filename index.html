@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f5f2" />
+    <meta
+      name="description"
+      content="Yu — software engineer building thoughtful products. Ideas into reality."
+    />
+    <meta property="og:title" content="YU. — Personal Portfolio" />
+    <meta
+      property="og:description"
+      content="Independent thinking · Thoughtful building. Personal portfolio of Yu."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <title>YU. — Personal Portfolio</title>
+    <link rel="stylesheet" href="/src/styles/main.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="nav">
+        <a class="brand" href="#home">YU.</a>
+        <button
+          class="nav-toggle"
+          id="yu-nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="yu-nav-menu"
+          aria-label="Open menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="nav-right" id="yu-nav-menu" aria-label="Main navigation">
+          <div class="nav-links">
+            <a href="#home" data-en="Home" data-zh="首页">Home</a>
+            <a href="#about" data-en="About" data-zh="关于">About</a>
+            <a href="#projects" data-en="Projects" data-zh="项目">Projects</a>
+            <a href="#contact" data-en="Contact" data-zh="联系">Contact</a>
+          </div>
+          <button class="lang" id="yu-lang" type="button">中 / EN</button>
+        </nav>
+      </header>
+      <main>
+        <section class="hero" id="home">
+          <div class="hero-copy">
+            <div
+              class="eyebrow"
+              data-en="Independent thinking · Thoughtful building"
+              data-zh="独立思考 · 用心创造"
+            >
+              Independent thinking · Thoughtful building
+            </div>
+            <h1 data-en="Ideas into<br>reality." data-zh="让想法<br>成为现实。">
+              Ideas into<br />reality.
+            </h1>
+            <p
+              class="hero-sub"
+              data-en="I'm Yu, a software engineer who loves building things."
+              data-zh="我是 Yu，一名热爱创造与构建的软件工程师。"
+            >
+              I'm Yu, a software engineer who loves building things.
+            </p>
+            <div class="actions">
+              <a class="primary" href="#projects"
+                ><span data-en="Explore my work" data-zh="探索我的作品">Explore my work</span
+                ><span>↗</span></a
+              >
+              <a
+                class="secondary"
+                href="#contact"
+                data-en="Get in touch ↗"
+                data-zh="联系我 ↗"
+                >Get in touch ↗</a
+              >
+            </div>
+          </div>
+          <div class="hero-art" aria-label="Abstract 3D geometric composition">
+            <div class="orb-glow"></div>
+            <div class="orbit"></div>
+            <div class="orbit two"></div>
+            <div class="orbit three"></div>
+            <div class="orb"></div>
+            <div class="shard one"></div>
+            <div class="shard two"></div>
+            <div class="shard three"></div>
+            <span class="orbit-dot dot-a"></span>
+            <span class="orbit-dot dot-b"></span>
+            <span class="orbit-dot dot-c"></span>
+            <i class="particle p1"></i>
+            <i class="particle p2"></i>
+            <i class="particle p3"></i>
+            <i class="particle p4"></i>
+            <i class="particle p5"></i>
+            <span class="keyword k-idea">IDEA</span>
+            <span class="keyword k-code">CODE</span>
+            <span class="keyword k-ai">AI</span>
+            <span class="keyword k-product">PRODUCT</span>
+          </div>
+        </section>
+        <section class="section about" id="about">
+          <div class="about-layout">
+            <div class="about-left">
+              <p class="section-num" data-en="01 / About" data-zh="01 / 关于">01 / About</p>
+              <h2 class="about-title" data-en="A little about me." data-zh="关于我。">
+                A little about me.
+              </h2>
+              <p
+                class="about-statement"
+                data-en='I turn curiosity into creation — building <span class="about-em">thoughtful software</span> that makes ideas useful.'
+                data-zh='我将好奇心化为创造 — 构建真正<span class="about-em">用心</span>、让想法派上用场的软件。'
+              >
+                I turn curiosity into creation — building
+                <span class="about-em">thoughtful software</span> that makes ideas useful.
+              </p>
+            </div>
+            <div class="about-right">
+              <p
+                class="about-tagline"
+                data-en="Curious by nature. Driven to build."
+                data-zh="天生好奇，乐于构建。"
+              >
+                Curious by nature. Driven to build.
+              </p>
+              <div class="skills-grid">
+                <div class="skill-cell">
+                  <h3 data-en="Product development" data-zh="产品开发">Product development</h3>
+                  <p
+                    data-en="From idea to real-world application."
+                    data-zh="从想法到可上线的真实产品。"
+                  >
+                    From idea to real-world application.
+                  </p>
+                </div>
+                <div class="skill-cell">
+                  <h3 data-en="Software architecture" data-zh="软件架构">Software architecture</h3>
+                  <p
+                    data-en="Building clear, maintainable systems."
+                    data-zh="打造清晰、可维护的系统。"
+                  >
+                    Building clear, maintainable systems.
+                  </p>
+                </div>
+                <div class="skill-cell">
+                  <h3 data-en="AI applications" data-zh="AI 应用">AI applications</h3>
+                  <p data-en="Making AI useful in real workflows." data-zh="让 AI 融入真实工作流。">
+                    Making AI useful in real workflows.
+                  </p>
+                </div>
+                <div class="skill-cell">
+                  <h3 data-en="Full-stack engineering" data-zh="全栈工程">Full-stack engineering</h3>
+                  <p
+                    data-en="Connecting systems from end to end."
+                    data-zh="把端到端的系统串联起来。"
+                  >
+                    Connecting systems from end to end.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="section projects" id="projects">
+          <p class="section-num" data-en="02 / Selected work" data-zh="02 / 精选作品">
+            02 / Selected work
+          </p>
+          <div class="project-head">
+            <h2 class="section-title" data-en="Things I've built." data-zh="我构建的作品。">
+              Things I've built.
+            </h2>
+            <p
+              class="project-note"
+              data-en="Independent products, open-source work, and engineering explorations."
+              data-zh="独立产品、开源实践与工程探索。"
+            >
+              Independent products, open-source work, and engineering explorations.
+            </p>
+          </div>
+          <div class="carousel" id="yu-carousel" tabindex="0">
+            <article class="project-card" id="yu-project-card">
+              <div class="project-visual visual--document" id="yu-project-visual" data-visual="document" aria-hidden="true">
+                <span class="project-slide-label" id="yu-project-slide-label">01 — IN DEVELOPMENT</span>
+                <div class="visual-inner"></div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span id="yu-project-cat-left">INDEPENDENT PRODUCT</span>
+                  <span id="yu-project-cat-right">IN DEVELOPMENT</span>
+                </div>
+                <h3 class="project-name" id="yu-project-name">Yworld</h3>
+                <p class="project-desc" id="yu-project-desc">
+                  A lightweight desktop app for macOS and Windows to read and edit Markdown, DOCX, and PDF.
+                </p>
+                <div class="tags" id="yu-project-tags"></div>
+                <div class="project-links" id="yu-project-links"></div>
+              </div>
+            </article>
+          </div>
+          <div class="carousel-foot">
+            <span class="carousel-index" id="yu-project-index-foot">01 / 04</span>
+            <div class="dots" id="yu-dots" aria-label="Choose project"></div>
+            <div class="carousel-arrows">
+              <button class="carousel-btn" id="yu-prev" type="button" aria-label="Previous project">
+                ←
+              </button>
+              <button class="carousel-btn" id="yu-next" type="button" aria-label="Next project">
+                →
+              </button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <section class="contact-section" id="contact">
+      <div class="wrap">
+        <div class="contact-panel">
+          <p class="section-num contact-num" data-en="03 / Contact" data-zh="03 / 联系">03 / Contact</p>
+          <div class="contact-grid">
+            <div class="contact-main">
+              <h2 data-en="Have an idea?<br>Let's make it real." data-zh="有想法？<br>一起实现。">
+                Have an idea?<br />Let's make it real.
+              </h2>
+              <p
+                class="contact-sub"
+                data-en="Open to thoughtful conversations and interesting collaborations."
+                data-zh="欢迎有深度的交流，也乐于参与有意思的合作。"
+              >
+                Open to thoughtful conversations and interesting collaborations.
+              </p>
+            </div>
+            <div class="contact-aside">
+              <div class="contact-row">
+                <span class="contact-email">yuu.jx@foxmail.com</span>
+                <span class="contact-rule" aria-hidden="true"></span>
+              </div>
+              <div class="contact-row">
+                <a href="https://github.com/jaxsyu" target="_blank" rel="noreferrer">GitHub ↗</a>
+                <span class="contact-rule" aria-hidden="true"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <footer class="site-footer">
+          <span>© 2026 YU. ALL RIGHTS RESERVED.</span>
+          <span data-en="BUILT WITH CURIOSITY." data-zh="以好奇心构建。">BUILT WITH CURIOSITY.</span>
+          <a href="#home" data-en="BACK TO TOP ↑" data-zh="返回顶部 ↑">BACK TO TOP ↑</a>
+        </footer>
+      </div>
+    </section>
+    <script type="module" src="/src/scripts/main.js"></script>
+  </body>
+</html>
