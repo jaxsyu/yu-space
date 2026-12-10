@@ -118,11 +118,15 @@ function initCarousel() {
 
     fields.links.innerHTML = p.links
       .map((item) => {
-        const label = `${isEn ? item.link : item.zhLink} ↗`;
-        if (item.external) {
-          return `<a class="project-link" href="${item.href}" target="_blank" rel="noreferrer">${label}</a>`;
+        const label = isEn ? item.link : item.zhLink;
+        if (item.textOnly) {
+          return `<span class="project-link-text">${label}</span>`;
         }
-        return `<a class="project-link" href="${item.href}">${label}</a>`;
+        const linkLabel = `${label} ↗`;
+        if (item.external) {
+          return `<a class="project-link" href="${item.href}" target="_blank" rel="noreferrer">${linkLabel}</a>`;
+        }
+        return `<a class="project-link" href="${item.href}">${linkLabel}</a>`;
       })
       .join('');
 

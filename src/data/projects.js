@@ -12,7 +12,15 @@ export const projects = [
     zhDesc: '面向 macOS 与 Windows 的轻量桌面文档应用，支持阅读与编辑 Markdown、DOCX、PDF；强调本地优先、沉浸体验与文件安全。',
     tags: ['Desktop', 'Markdown', 'DOCX / PDF'],
     tagsZh: ['桌面', 'Markdown', 'DOCX / PDF'],
-    links: [{ link: 'Currently building', zhLink: '正在构建', href: '#contact', external: false }],
+    links: [
+      { link: 'Currently building', zhLink: '正在构建', textOnly: true },
+      {
+        link: 'Official website',
+        zhLink: '官方网站',
+        href: 'https://yworld-website.pages.dev/',
+        external: true,
+      },
+    ],
   },
   {
     visual: 'video',

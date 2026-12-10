@@ -842,6 +842,11 @@ h1 {
   white-space: nowrap;
   color: var(--link-muted);
 }
+.project-link-text {
+  font-size: 12px;
+  white-space: nowrap;
+  color: var(--text-secondary);
+}
 .carousel-foot {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
